@@ -1,9 +1,9 @@
 cask "voltius" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.88.5"
-  sha256 arm:   "13725377b30a75587b12d58ea30a94b0b711d35af69330b5b433e4e2a074cb84",
-         intel: "059ee42ea5d17bea8ed1dabc3ea130d0200d66146edfb0a7ec4f0a6ec02418c0"
+  version "0.89.0"
+  sha256 arm:   "73e0916344da8997f9fd6992c2247854ad0f278609f0d2147003961f86a25ec6",
+         intel: "7203cea7d40d28bd30773e0d19cdc6424a686d360d48ef7af6fa6171c52772a0"
 
   url "https://github.com/VoltiusApp/voltius/releases/download/v#{version}/Voltius_#{version}_#{arch}.dmg"
   name "Voltius"
